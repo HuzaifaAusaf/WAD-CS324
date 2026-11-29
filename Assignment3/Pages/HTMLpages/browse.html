@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore electric vehicles, compare specifications, and find an EV that fits your lifestyle.">
+    <title>Browse Electric Vehicles | EV Hub</title>
+    <link rel="stylesheet" href="../CSSpages/browser.css">
+    <link rel="stylesheet" href="../../index.css">
+    <script src="../../index.js" defer></script>
+    <script src="../JSpages/lazy-loading.js" defer></script>
+    <script src="../JSpages/browser.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">ELECTRIC MOBILITY, REIMAGINED</p>
+                <h1>Find the EV that<br><span>moves you forward.</span></h1>
+                <p>Compare electric cars, discover everyday efficiency, and make your next drive a smarter one.</p>
+            </div>
+
+            <div class="ev_image">
+                <img data-src="../../Assets/images/BYD.jpg" alt="Electric vehicle">
+            </div>
+        </section>
+
+        <section class="search-panel" id="browse">
+            <h2>Browse Electric Vehicles</h2>
+            <p class="section-intro">Choose your priorities. Compare the details that matter.</p>
+
+            <div class="vehicle-controls">
+                <div class="control-group">
+                    <label for="vehicle-search">Search by vehicle name</label>
+                    <input type="search" id="vehicle-search" placeholder="e.g. Tesla, BYD, Kia" autocomplete="off">
+                </div>
+
+                <div class="control-group">
+                    <label for="budget-filter">Filter by price</label>
+                    <select id="budget-filter">
+                        <option value="all">All prices</option>
+                        <option value="under-5">Under PKR 5 million</option>
+                        <option value="5-to-10">PKR 5–10 million</option>
+                        <option value="over-10">Above PKR 10 million</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="sort">Sort vehicles by</label>
+                    <select id="sort">
+                        <option value="price-low">Price: low to high</option>
+                        <option value="price-high">Price: high to low</option>
+                        <option value="range-high">Driving range: high to low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </div>
+            </div>
+            <p id="results-message" class="results-message" aria-live="polite"></p>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Vehicles</h2>
+            <p class="section-intro">Vehicle Information</p>
+            <div id="ev-container" class="ev-container" aria-live="polite"></div>
+        </section>
+
+        <section class="comparison-panel" id="comparison-panel">
+            <h2>Quick Comparison</h2>
+            <p class="section-intro">Choose up to two vehicles by clicking their Compare buttons.</p>
+            <p id="comparison-message" class="comparison-message" aria-live="polite">No vehicles selected yet.</p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Specifications of your selected vehicles</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Specification</th>
+                            <th scope="col" id="compare-name-1">Vehicle 1</th>
+                            <th scope="col" id="compare-name-2">Vehicle 2</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparison-body"></tbody>
+                </table>
+            </div>
+            <div class="selection-summary" aria-live="polite">
+                <h3>Selection Summary</h3>
+                <p>Selected vehicles: <strong id="selected-count">0</strong></p>
+                <p>Combined price: <strong id="selected-total">PKR 0</strong></p>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="benefit">
+                <h3>Lower Running Costs</h3>
+                <p>Compare prices and vehicle range before choosing.</p>
+            </div>
+            <div class="benefit">
+                <h3>Everyday Efficiency</h3>
+                <p>Explore EV options for your daily travel needs.</p>
+            </div>
+            <div class="benefit">
+                <h3>Cleaner Mobility</h3>
+                <p>Learn about electric transport and your options.</p>
+            </div>
+        </section>
+
+        <section class="predictor" id="predictor">
+            <h2>Find Your Perfect EV Match</h2>
+            <p>Share your budget and routine to explore options that may fit your needs.</p>
+            <a class="button button-secondary" href="predictor.html">Try the EV Predictor</a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+
+</body>
+</html>
