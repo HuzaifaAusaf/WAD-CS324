@@ -1,0 +1,10 @@
+#recommendation {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+#submit-button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}

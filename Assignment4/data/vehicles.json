@@ -1,0 +1,68 @@
+[
+  {
+    "id": "V1",
+    "name": "Kia EV6",
+    "image": "/Assets/images/ev_kia1.jpeg",
+    "type": "Electric Vehicle",
+    "price": 4200000,
+    "range": 280,
+    "battery": 38,
+    "capacity": 5,
+    "bodyType": "suv"
+  },
+  {
+    "id": "V2",
+    "name": "BYD Seal",
+    "image": "/Assets/images/BYD.jpg",
+    "type": "Electric Vehicle",
+    "price": 6500000,
+    "range": 350,
+    "battery": 40,
+    "capacity": 5,
+    "bodyType": "sedan"
+  },
+  {
+    "id": "V3",
+    "name": "BYD Atto 3",
+    "image": "/Assets/images/byd electric and hybrid.jpeg",
+    "type": "Electric Vehicle",
+    "price": 3700000,
+    "range": 250,
+    "battery": 30,
+    "capacity": 4,
+    "bodyType": "suv"
+  },
+  {
+    "id": "V4",
+    "name": "Audi e-tron",
+    "image": "/Assets/images/etron.jpeg",
+    "type": "Electric Vehicle",
+    "price": 8900000,
+    "range": 450,
+    "battery": 68,
+    "capacity": 5,
+    "bodyType": "suv"
+  },
+  {
+    "id": "V5",
+    "name": "Tesla Model Y",
+    "image": "/Assets/images/tesla_modely.jpeg",
+    "type": "Electric Vehicle",
+    "price": 10900000,
+    "range": 600,
+    "battery": 90,
+    "capacity": 5,
+    "bodyType": "suv"
+  },
+  {
+    "id": "V6",
+    "name": "Tesla Model 3",
+    "image": "/Assets/images/tesla_model3.jpeg",
+    "type": "Electric Vehicle",
+    "price": 30700000,
+    "range": 700,
+    "battery": 98,
+    "capacity": 5,
+    "bodyType": "sedan"
+  }
+]

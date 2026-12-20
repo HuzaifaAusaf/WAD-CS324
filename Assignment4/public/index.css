@@ -1,0 +1,133 @@
+
+
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 5%;
+    background-color: white;
+    border-bottom: 1px solid lightgray;
+    position: relative;
+    z-index: 100;
+}
+
+
+
+.logo {
+    color: seagreen;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Navigation set */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: darkslategray;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.main-nav a:hover {
+    color: seagreen;
+}
+
+.main-nav .active-link {
+    color: seagreen;
+    font-weight: bold;
+    border-bottom: 2px solid seagreen;
+    padding-bottom: 5px;
+}
+
+/* Hamburger Button */
+
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: seagreen;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* foot set */
+
+.site-footer {
+    background-color: #173b32;
+    color: white;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* mob set */
+
+@media screen and (max-width: 768px) {
+
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        width: 100%;
+        padding: 20px 0 5px;
+    }
+
+    .main-nav.show-menu {
+        display: flex;
+    }
+
+    .main-nav a {
+        width: 100%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
